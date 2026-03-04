@@ -5,7 +5,7 @@ b) Protéger l'intégrité des données
 c) Permettre l'héritage multiple
 d) Réduire la taille du binaire
 
-*REPONSE : b)*
+**REPONSE : b)**
 
 Q2 — Modificateurs d'accès
 Le mot-clé protected signifie :
